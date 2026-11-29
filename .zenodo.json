@@ -1,0 +1,13 @@
+{
+  "title": "Rainfall trends, urban growth and flood risk in Lagos, Nigeria (1981-2024)",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Asikpo, Albert Atta",
+      "orcid": "0009-0004-0541-1076"
+    }
+  ],
+  "description": "Daily rainfall for Lagos from three datasets (CHIRPS, ERA5, NASA POWER), 1981-2024, analysed with ETCCDI indices, Mann-Kendall and Sen's slope trend tests, Pettitt change-point tests and Gumbel extreme-value analysis. No trend holds across all three datasets. A Curve Number runoff model linked to GHSL built-up area shows that in the Lekki-Ajah corridor built-up land rose from 16 % to 26 % (2005-2024) and the share of rain running off rose by about a third. Includes Python analysis code, input data and results.",
+  "license": "MIT",
+  "keywords": ["rainfall trends", "climate extremes", "urban flooding", "runoff", "CHIRPS", "ERA5", "NASA POWER", "GHSL", "Lagos", "Nigeria"]
+}
