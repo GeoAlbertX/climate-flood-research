@@ -1,5 +1,7 @@
 # Rainfall, urban growth and flood risk in Lagos, Nigeria (2005–2024)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24658035.svg)](https://doi.org/10.5281/zenodo.24658035)
+
 Flooding in Lagos seems to get worse every rainy season, and people usually blame either "heavier rain" or "too much building". I wanted to see what the data actually says. This repository contains three connected studies that look at the question from different sides:
 
 | | Study | Question | Main methods |
