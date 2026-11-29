@@ -1,4 +1,4 @@
-# Rainfall, urban growth and flood risk in Lagos, Nigeria (2005–2024)
+# Rainfall, urban growth and flood risk in Lagos, Nigeria (1981–2024)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24658035.svg)](https://doi.org/10.5281/zenodo.24658035)
 
