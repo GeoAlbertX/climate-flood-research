@@ -1,6 +1,6 @@
 # Project 3: Lost wetlands, land reclamation and flood storage in Lagos (1986–2050)
 
-Atta Albert · Research in progress · Google Earth Engine, Landsat, Sentinel-2, Random Forest, Python
+Asikpo A. Albert · Research in progress · Google Earth Engine, Landsat, Sentinel-2, Random Forest, Python
 
 **Keywords:** land reclamation, wetland loss, mangroves, dredging, flood storage, land-use change, Random Forest, Google Earth Engine, Lagos Lagoon, urban flooding
 

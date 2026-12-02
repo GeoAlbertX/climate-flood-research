@@ -52,7 +52,7 @@ for ax in axs:
 fig.suptitle("Central Lagos, 1981–2024: three datasets, three different trends (thin = yearly values, "
              "thick = Sen's slope)", fontsize=12, fontweight="bold", x=0.01, ha="left")
 fig.text(0.01, -0.02, "Data: CHIRPS v2.0 (Climate Hazards Center, UCSB), ERA5 (ECMWF/Copernicus, via Open-Meteo), "
-         "NASA POWER. Analysis: Atta Albert, 2026.", fontsize=8, color="#444444")
+         "NASA POWER. Analysis: Asikpo A. Albert, 2026.", fontsize=8, color="#444444")
 fig.tight_layout()
 out = ROOT / "project1_rainfall_trends" / "results_chirps_1981_2024" / "figures" / "three_datasets.png"
 fig.savefig(out, dpi=170, bbox_inches="tight", facecolor="white")

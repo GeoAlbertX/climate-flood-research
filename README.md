@@ -73,4 +73,4 @@ Code is released under the MIT License (see [`LICENSE`](LICENSE)). The data rema
 
 ## Author
 
-Atta Albert, BSc Geography. Contact: albertsecurx@gmail.com
+Asikpo A. Albert, BSc Geography. Contact: albertsecurx@gmail.com

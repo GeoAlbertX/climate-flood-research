@@ -1,6 +1,6 @@
 # Project 1 — Is the Rain Changing? A Statistical Analysis of Rainfall Patterns and Extreme-Rainfall Trends in Lagos, Nigeria (2005–2024)
 
-Atta Albert · Independent research project · Python (pandas, NumPy, SciPy, Matplotlib), NASA POWER / ERA5 climate data
+Asikpo A. Albert · Independent research project · Python (pandas, NumPy, SciPy, Matplotlib), NASA POWER / ERA5 climate data
 
 **Keywords:** climate variability, rainfall trend, Mann-Kendall, Sen's slope, extreme rainfall, ETCCDI indices, return period, Gumbel distribution, urban flooding
 

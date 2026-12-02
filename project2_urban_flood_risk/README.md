@@ -1,6 +1,6 @@
 # Project 2 — Concrete, Climate and Floods: Modelling How Urban Growth and Changing Rainfall Drive Flood Risk in Lagos, and Testing Sustainable Drainage Solutions (2005–2024)
 
-Atta Albert · Independent research project · Python, SCS Curve Number hydrology, Google Earth Engine (GHSL), statistics
+Asikpo A. Albert · Independent research project · Python, SCS Curve Number hydrology, Google Earth Engine (GHSL), statistics
 
 **Keywords:** urban flooding, impervious surfaces, rainfall–runoff modelling, SCS Curve Number, Poisson regression, attribution, sustainable urban drainage (SuDS), nature-based solutions, urban planning, SDG 11 & 13
 

@@ -1,6 +1,6 @@
 # Long-record check: is Lagos rainfall really changing? (1981–2024, three datasets)
 
-*Atta Albert, November 2026*
+*Asikpo A. Albert, November 2026*
 
 ## Why I did this
 
